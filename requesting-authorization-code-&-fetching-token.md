@@ -1,0 +1,1 @@
+http://localhost:3000/oauth2/authorize?client_id=123&response_type=code&redirect_uri=http://localhost:3000
